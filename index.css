@@ -1,0 +1,15 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FF8400;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    height: 100vh;
+    color: #FFF;
+    font-family: "Google Sans", sans-serif;
+    font-size: 2.5rem;
+}

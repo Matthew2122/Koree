@@ -1,0 +1,382 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fff0df;
+    font-family: "Google Sans", sans-serif;
+}
+
+.cont h3{
+    padding: 20px 30px;
+    color: #FF8400;
+    text-shadow: 8px 8px 4px rgba(0, 0, 0, 0.4);
+}
+
+.con1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+}
+.con1 i{
+    display: none;
+}
+
+.con2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 100%;
+    gap: 10px;
+}
+.con2 img{
+    width: 200px;
+    height: 250px;
+    margin-bottom: 10px;
+}
+.con2 h3{
+    font-size: 20px;
+    color: #000;
+    text-align: center;
+}
+.con2 p{
+    font-size: 16px;
+    color: #3d3d3d;
+    text-align: center;
+    width: 90%;
+}
+
+.con3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+    gap: 20px;
+}
+.con3 a{
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 18px;
+    width: 20rem;
+    padding: 10px 20px;
+    background-color: #FF8400;
+    border-radius: 5px;
+}
+.con3 a:last-child{
+    background-color: #c1b8b8;
+    border: 1px solid #707070;
+}
+
+@media screen and (max-width: 1115px) {
+.con1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    gap: 50px;
+}
+
+.con2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 80%;
+    gap: 10px;
+}
+.con2 img{
+    width: 170px;
+    height: 220px;
+    margin-bottom: 10px;
+}
+.con2 h3{
+    font-size: 20px;
+    color: #000;
+    text-align: center;
+}
+.con2 p{
+    font-size: 16px;
+    color: #3d3d3d;
+    text-align: center;
+    width: 100%;
+}
+
+.con3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+    gap: 20px;
+}
+.con3 a{
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    width: 15rem;
+    padding: 10px 20px;
+    background-color: #FF8400;
+    border-radius: 5px;
+}
+.con3 a:last-child{
+    background-color: #c1b8b8;
+    border: 1px solid #707070;
+}
+}
+
+@media screen and (max-width: 950px) {
+.con1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    gap: 50px;
+}
+
+.con2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 80%;
+    gap: 10px;
+}
+.con2 img{
+    width: 150px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+.con2 h3{
+    font-size: 18px;
+    color: #000;
+    text-align: center;
+}
+.con2 p{
+    font-size: 16px;
+    color: #3d3d3d;
+    text-align: center;
+    width: 80%;
+}
+
+.con3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+    gap: 10px;
+}
+.con3 a{
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 14px;
+    width: 12rem;
+    padding: 10px 20px;
+    background-color: #FF8400;
+    border-radius: 5px;
+}
+.con3 a:last-child{
+    background-color: #c1b8b8;
+    border: 1px solid #707070;
+}
+}
+
+@media screen and (max-width: 790px) {
+.con1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    gap: 70px;
+}
+
+.con2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 80%;
+    gap: 10px;
+}
+.con2 img{
+    width: 150px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+.con2 h3{
+    font-size: 18px;
+    color: #000;
+    text-align: center;
+}
+.con2 p{
+    font-size: 16px;
+    color: #3d3d3d;
+    text-align: center;
+    width: 100%;
+}
+
+.con3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+    gap: 10px;
+}
+.con3 a{
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 14px;
+    width: 12rem;
+    padding: 10px 20px;
+    background-color: #FF8400;
+    border-radius: 5px;
+}
+.con3 a:last-child{
+    background-color: #c1b8b8;
+    border: 1px solid #707070;
+}
+}
+
+@media screen and (max-width: 630px) {
+.con1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    gap: 0px;
+}
+/* .con1 i{
+    display: block;
+} */
+
+.con2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 80%;
+    gap: 10px;
+}
+.con2 img{
+    width: 120px;
+    height: 170px;
+    margin-bottom: 10px;
+}
+.con2 h3{
+    font-size: 16px;
+    color: #000;
+    width: 100%;
+    text-align: center;
+}
+.con2 p{
+    font-size: 14px;
+    color: #3d3d3d;
+    text-align: center;
+    width: 90%;
+}
+
+.con3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+    gap: 10px;
+}
+.con3 a{
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 14px;
+    width: 12rem;
+    padding: 10px 20px;
+    background-color: #FF8400;
+    border-radius: 5px;
+}
+.con3 a:last-child{
+    background-color: #c1b8b8;
+    border: 1px solid #707070;
+}
+}
+
+@media screen and (max-width: 530px) {
+.con1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 0px;
+}
+/* .con1 i{
+    display: block;
+} */
+
+.con2{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 10px;
+}
+.con2 img{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 2.0);
+}
+.con2 h3{
+    font-size: 16px;
+    color: #000;
+    width: 100%;
+    text-align: center;
+}
+.con2 p{
+    font-size: 14px;
+    color: #3d3d3d;
+    text-align: center;
+    width: 70%;
+}
+
+.con3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+    gap: 10px;
+}
+.con3 a{
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 14px;
+    width: 12rem;
+    padding: 10px 20px;
+    background-color: #FF8400;
+    border-radius: 5px;
+}
+.con3 a:last-child{
+    background-color: #c1b8b8;
+    border: 1px solid #707070;
+}
+}
